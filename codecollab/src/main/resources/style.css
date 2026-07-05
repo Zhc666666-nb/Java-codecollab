@@ -1,0 +1,330 @@
+/* ============================================================
+   CodeCollab JavaFX 深海蓝暗色主题
+   ============================================================ */
+
+/* --- 根 --- */
+.root {
+    -fx-font-family: "SansSerif";
+    -fx-background-color: #1a1a2e;
+}
+
+/* --- 状态标签 --- */
+.status-error {
+    -fx-text-fill: #e74c3c;
+}
+
+.status-info {
+    -fx-text-fill: #3498db;
+}
+
+/* --- 按钮 --- */
+.button {
+    -fx-background-color: #252540;
+    -fx-text-fill: #c8c8d8;
+    -fx-border-color: #35355a;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #303050;
+}
+
+.button:pressed {
+    -fx-background-color: #1a5276;
+}
+
+.button:default {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-border-color: #2980b9;
+}
+
+.button:default:hover {
+    -fx-background-color: #2980b9;
+}
+
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+
+/* --- 切换按钮 --- */
+.toggle-button {
+    -fx-background-color: #252540;
+    -fx-text-fill: #8888aa;
+    -fx-border-color: #35355a;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 4 10 4 10;
+    -fx-cursor: hand;
+    -fx-font-size: 11px;
+}
+
+.toggle-button:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-border-color: #2980b9;
+}
+
+.toggle-button:hover {
+    -fx-background-color: #303050;
+}
+
+.toggle-button:selected:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* --- 文本输入 --- */
+.text-field, .password-field {
+    -fx-background-color: #1e1e32;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #35355a;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-padding: 7 10 7 10;
+    -fx-prompt-text-fill: #5a5a7a;
+}
+
+.text-field:focused, .password-field:focused {
+    -fx-border-color: #3498db;
+    -fx-background-color: #222238;
+}
+
+.text-area {
+    -fx-background-color: #1e1e32;
+    -fx-text-fill: #e0e0e0;
+    -fx-border-color: #35355a;
+    -fx-border-radius: 4;
+    -fx-background-radius: 4;
+    -fx-prompt-text-fill: #5a5a7a;
+}
+
+.text-area .content {
+    -fx-background-color: #1e1e32;
+}
+
+.text-area:focused {
+    -fx-border-color: #3498db;
+}
+
+/* --- 标签 --- */
+.label {
+    -fx-text-fill: #c8c8d8;
+}
+
+/* --- 分隔线 --- */
+.separator .line {
+    -fx-border-color: #35355a;
+}
+
+/* --- 菜单栏 --- */
+.menu-bar {
+    -fx-background-color: #151528;
+    -fx-border-color: #252540;
+    -fx-border-width: 0 0 1 0;
+}
+
+.menu-bar .label {
+    -fx-text-fill: #b0b0c0;
+}
+
+.menu {
+    -fx-text-fill: #b0b0c0;
+}
+
+.menu:hover, .menu:showing {
+    -fx-background-color: #252540;
+}
+
+.menu-item {
+    -fx-background-color: #151528;
+    -fx-text-fill: #b0b0c0;
+}
+
+.menu-item:hover {
+    -fx-background-color: #3498db;
+}
+
+.context-menu {
+    -fx-background-color: #151528;
+    -fx-border-color: #252540;
+}
+
+/* --- Tab 面板 --- */
+.tab-pane {
+    -fx-background-color: #1a1a2e;
+}
+
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: #151528;
+}
+
+.tab {
+    -fx-background-color: #1e1e32;
+    -fx-text-fill: #8888aa;
+    -fx-padding: 4 10 4 10;
+}
+
+.tab:selected {
+    -fx-background-color: #1a1a2e;
+    -fx-text-fill: #e0e0e0;
+}
+
+.tab .tab-label {
+    -fx-text-fill: #8888aa;
+}
+
+.tab:selected .tab-label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.tab-close-button {
+    -fx-background-color: transparent;
+}
+
+.tab-close-button:hover {
+    -fx-background-color: #e74c3c;
+}
+
+/* --- 列表 --- */
+.list-view {
+    -fx-background-color: #1e1e32;
+    -fx-border-color: #252540;
+}
+
+.list-cell {
+    -fx-background-color: #1e1e32;
+    -fx-text-fill: #c8c8d8;
+    -fx-padding: 6 10 6 10;
+}
+
+.list-cell:filled:hover {
+    -fx-background-color: #252540;
+}
+
+.list-cell:filled:selected {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+/* --- 滚动条 --- */
+.scroll-bar {
+    -fx-background-color: #1a1a2e;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #35355a;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #45456a;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #1e1e32;
+}
+
+/* --- 滚动面板 --- */
+.scroll-pane {
+    -fx-background-color: #1a1a2e;
+}
+
+/* --- 分割面板 --- */
+.split-pane {
+    -fx-background-color: #1a1a2e;
+}
+
+.split-pane-divider {
+    -fx-background-color: #252540;
+    -fx-padding: 0 1 0 1;
+}
+
+/* --- 对话框 --- */
+.dialog-pane {
+    -fx-background-color: #1e1e32;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #c8c8d8;
+}
+
+.dialog-pane .button-bar {
+    -fx-background-color: #151528;
+}
+
+/* --- 提示框 --- */
+.alert {
+    -fx-background-color: #1e1e32;
+}
+
+.alert .label {
+    -fx-text-fill: #c8c8d8;
+}
+
+/* --- 代码高亮（RichTextFX CodeArea） --- */
+.code-area {
+    -fx-background-color: #0d0d1a;
+}
+
+.code-area .text {
+    -fx-fill: #d0d0e0;
+}
+
+.code-area .lineno {
+    -fx-background-color: #0d0d1a;
+    -fx-text-fill: #505070;
+    -fx-font-family: "Consolas";
+}
+
+/* 语法着色 */
+.keyword {
+    -fx-fill: #569cd6;
+    -fx-font-weight: bold;
+}
+
+.string {
+    -fx-fill: #ce9178;
+}
+
+.comment {
+    -fx-fill: #6a9955;
+    -fx-font-style: italic;
+}
+
+.number {
+    -fx-fill: #b5cea8;
+}
+
+.annotation {
+    -fx-fill: #d7ba7d;
+}
+
+.plain {
+    -fx-fill: #d0d0e0;
+}
+
+/* --- 代码复制按钮 --- */
+.code-copy-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8888aa;
+    -fx-padding: 1 6 1 6;
+    -fx-cursor: hand;
+    -fx-font-size: 10px;
+}
+
+.code-copy-btn:hover {
+    -fx-text-fill: #ffffff;
+}
+
+/* --- 消息卡片 --- */
+.message-card {
+    -fx-background-color: #252540;
+    -fx-background-radius: 6;
+    -fx-border-color: #35355a;
+    -fx-border-radius: 6;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 4 6 4 6;
+}

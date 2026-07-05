@@ -1,0 +1,28 @@
+# Maven
+target/
+*.jar
+*.war
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config (contains API keys — do NOT commit)
+config.properties
+
+# Data (runtime generated)
+data/users.json
+data/friends.json
+data/groups.json
+data/messages/
+
+# Logs
+*.log
